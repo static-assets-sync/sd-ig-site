@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Storage Dynamics | Logistics, Storage &amp; AI Coordination</title>
+<meta name="description" content="Private group supporting logistics coordination, self storage systems, and AI-assisted infrastructure tools. All activity is internal-use only and not open to the public.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --navy: #152238;
+    --navy-deep: #0e1728;
+    --gold: #a3803e;
+    --gold-soft: #c9b07c;
+    --ink: #1c2534;
+    --body: #455061;
+    --line: #e4e0d6;
+    --panel: #f7f5f0;
+  }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    color: var(--ink);
+    background: #ffffff;
+    line-height: 1.65;
+  }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 32px; }
+
+  /* Masthead */
+  .topbar {
+    background: var(--navy-deep);
+    border-bottom: 3px solid var(--gold);
+  }
+  .topbar .wrap {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-top: 18px;
+    padding-bottom: 18px;
+  }
+  .brand {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.22em;
+    color: #ffffff;
+  }
+  .brand-sub {
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+  }
+
+  /* Hero */
+  .hero {
+    background: var(--navy);
+    color: #e8ebf1;
+    padding: 88px 0 76px;
+  }
+  .hero h1, .hero h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 40px;
+    font-weight: 400;
+    letter-spacing: 0.01em;
+    color: #ffffff;
+    margin-bottom: 20px;
+  }
+  .hero h1::after, .hero h2::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 2px;
+    background: var(--gold);
+    margin-top: 18px;
+  }
+  .hero p {
+    max-width: 640px;
+    font-size: 17px;
+    color: #c6cdd9;
+  }
+  .portfolio-strip {
+    margin-top: 44px;
+    padding-top: 22px;
+    border-top: 1px solid rgba(255,255,255,0.14);
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--gold-soft);
+  }
+
+  /* Sections */
+  section { padding: 72px 0 8px; }
+  .section-head {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--navy);
+    margin-bottom: 14px;
+  }
+  .section-head::after {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 2px;
+    background: var(--gold);
+    margin-top: 12px;
+  }
+  .section-intro {
+    max-width: 680px;
+    font-size: 16px;
+    color: var(--body);
+    margin-bottom: 12px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    margin-top: 36px;
+  }
+  .grid.two { grid-template-columns: repeat(2, 1fr); }
+  @media (max-width: 860px) {
+    .grid, .grid.two { grid-template-columns: 1fr; }
+    .hero h1, .hero h2 { font-size: 32px; }
+    .hero { padding: 64px 0 56px; }
+  }
+  .card {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-top: 3px solid var(--gold);
+    padding: 26px 24px 22px;
+  }
+  .card h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 19px;
+    font-weight: 400;
+    color: var(--navy);
+    margin-bottom: 10px;
+  }
+  .card p { font-size: 14.5px; color: var(--body); }
+
+  .plain p {
+    max-width: 680px;
+    font-size: 16px;
+    color: var(--body);
+    margin-bottom: 14px;
+  }
+
+  /* Closing band */
+  .closing {
+    margin-top: 72px;
+    background: var(--navy);
+    color: #e8ebf1;
+    padding: 64px 0;
+  }
+  .closing h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 26px;
+    font-weight: 400;
+    color: #ffffff;
+    margin-bottom: 14px;
+  }
+  .closing h2::after {
+    content: "";
+    display: block;
+    width: 44px;
+    height: 2px;
+    background: var(--gold);
+    margin-top: 12px;
+  }
+  .closing p { max-width: 620px; color: #c6cdd9; font-size: 15.5px; margin-bottom: 12px; }
+  .closing a { color: var(--gold-soft); text-decoration: none; border-bottom: 1px solid var(--gold-soft); }
+  .closing a:hover { color: #ffffff; border-bottom-color: #ffffff; }
+  .contact-block { margin-top: 44px; }
+
+  /* Footer */
+  footer {
+    background: var(--navy-deep);
+    padding: 28px 0;
+    color: #8d97a8;
+    font-size: 13px;
+  }
+  footer .wrap {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+  }
+  footer a { color: var(--gold-soft); text-decoration: none; }
+  footer a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <div class="brand">STORAGE DYNAMICS</div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h2>Welcome</h2>
+    <p>We are a private coordination group focused on operational infrastructure. We support early-stage deployment of self storage systems, cloud-based logistics tooling, and AI-assisted infrastructure for internal and partner use.</p>
+    <div class="portfolio-strip">Portfolio: Value Help, Walking Power, Storage Dynamics.</div>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section>
+    <h2 class="section-head">Why Choose Storage Dynamics?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Proven Track Record</h3>
+        <p>Our discreet coordination model empowers trusted partners with lightweight operational tools, resilient site support, and AI-enhanced systems tailored for field logistics, self storage, and localized deployments.</p>
+      </div>
+      <div class="card">
+        <h3>Diverse Portfolios</h3>
+        <p>We support a range of infrastructure-focused initiatives including self storage site coordination, operational real estate enablement, cloud-based logistics tooling, and AI-powered routing systems. Our work also includes partner-based deployments designed to enhance resilience and enable humanitarian access in under-resourced environments.</p>
+      </div>
+      <div class="card">
+        <h3>Expert Guidance</h3>
+        <p>We bring decades of experience across logistics, field ops, AI systems, and localized infrastructure. Our internal advisory model ensures focused, low-noise execution with no public exposure or overhead.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2 class="section-head">Our Track Record</h2>
+    <p>Since 1998, we've supported operational rollouts and infrastructure coordination across logistics sites, self storage environments, and digital tooling layers. Our work emphasizes AI-assisted systems, partner-based deployments, and lightweight solutions designed for internal and field use.</p>
+    <p>We do not offer public-facing services, investment products, or financial tools. All projects are privately coordinated and invitation-only.</p>
+  </section>
+
+  <section>
+    <h2 class="section-head">What Sets Us Apart?</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Innovative Solutions</h3>
+        <p>From adaptive self storage layouts to AI-based coordination flows, our tools are designed to function in low-resource, high-trust environments. All systems are built for internal use and field operability.</p>
+      </div>
+      <div class="card">
+        <h3>Transparent Performance</h3>
+        <p>We do not offer financial services. Our work is invitation-only, with no public-facing platform, capital management, or service access. All engagements are privately managed, discreet, and compliant.</p>
+      </div>
+      <div class="card">
+        <h3>Community Engagement</h3>
+        <p>We quietly support community-focused infrastructure and logistics pilots, empowering field teams with AI-assisted tools, secure systems, and local deployment capacity. Our role is support, not spotlight.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="plain">
+    <h2 class="section-head">Our Funding Approach</h2>
+    <p>We do not raise or manage funds on behalf of others. All projects are internally initiated or directly supported by vetted collaborators. No investing. No financial products. No transmission of funds.</p>
+  </section>
+
+  <section>
+    <h2 class="section-head">Our Offerings</h2>
+    <div class="grid two">
+      <div class="card">
+        <h3>Tailored Coordination</h3>
+        <p>We design internal-use systems that align with operational needs in self storage, logistics management, cloud coordination, and philanthropic infrastructure support.</p>
+      </div>
+      <div class="card">
+        <h3>Educational Resources</h3>
+        <p>Access resources and our help!</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="closing">
+  <div class="wrap">
+    <h2>Join Storage Dynamics Investment Group Today!</h2>
+    <p>If you work in storage, logistics, or community-based infrastructure and are seeking private collaboration, contact us. We review inquiries manually and do not onboard the public.</p>
+    <div class="contact-block">
+      <h2>Contact Us</h2>
+      <p>Questions or need assistance? Our team at Storage Dynamics is here to help.</p>
+      <p><a href="mailto:dev@sd-ig.com">Dev@sd-ig.com</a></p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Address: 1143 West Center Street Orem, UT 84057. United States</span>
+    <span>SD-IG 2015. All rights reserved. &nbsp;&nbsp; <a href="mailto:Careers@sd-ig.com">Careers@sd-ig.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
